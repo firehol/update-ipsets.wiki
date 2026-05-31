@@ -1,130 +1,132 @@
 ## Getting Started
 
-- [Home](Home.md)
-- [About update-ipsets](about-update-ipsets.md)
-- [Quick Start](quick-start.md)
+- [Home](Home)
+- [About update-ipsets](about-update-ipsets)
+- [Quick Start](quick-start)
 
 ## Installation
 
-- [Installation](installation/installation.md)
-- [Systemd Setup](installation/systemd-setup.md)
-- [TLS Configuration](installation/tls-configuration.md)
-- [Memory Planning](installation/memory-planning.md)
-- [Filesystem Layout](installation/filesystem-layout.md)
+- [Installation](installation)
+- [Systemd Setup](systemd-setup)
+- [TLS Configuration](tls-configuration)
+- [Memory Planning](memory-planning)
+- [Filesystem Layout](filesystem-layout)
 
 ## Running the Daemon
 
-- [Daemon Command Reference](running/daemon-reference.md)
-- [Environment Variables](running/environment-variables.md)
-- [Configuration Reload](running/configuration-reload.md)
-- [Listener Topologies](running/listener-topologies.md)
-- [Admin Authentication](running/admin-authentication.md)
+- [Daemon Command Reference](daemon-reference)
+- [Environment Variables](environment-variables)
+- [Configuration Reload](configuration-reload)
+- [Listener Topologies](listener-topologies)
+- [Admin Authentication](running-admin-authentication)
 
 ## Configuration
 
-- [Configuration Concepts](configuration/configuration-concepts.md)
-- [Runtime Settings](configuration/runtime-settings.md)
-- [Categories](configuration/categories.md)
-- [Provider Defaults](configuration/provider-defaults.md)
+- [Configuration Concepts](configuration-concepts)
+- [Runtime Settings](runtime-settings)
+- [Categories](categories)
+- [Provider Defaults](provider-defaults)
 
 ## Feed Configuration
 
-- [Feed Families](feeds/feed-families.md)
-- [Source Feeds](feeds/source-feeds.md)
-- [Static Feeds](feeds/static-feeds.md)
-- [Merge Feeds](feeds/merge-feeds.md)
-- [Artifact Parents](feeds/artifact-parents.md)
-- [History Derivatives](feeds/history-derivatives.md)
-- [Provider Databases](feeds/provider-databases.md)
-- [Use Roles](feeds/use-roles.md)
-- [Legal Fields](feeds/legal-fields.md)
-- [Feed Visibility & Lifecycle](feeds/feed-visibility-lifecycle.md)
-- [YAML Field Reference](feeds/yaml-field-reference.md)
+- [Feed Families](feed-families)
+- [Source Feeds](source-feeds)
+- [Static Feeds](static-feeds)
+- [Merge Feeds](merge-feeds)
+- [Artifact Parents](artifact-parents)
+- [History Derivatives](history-derivatives)
+- [Provider Databases](provider-databases)
+- [Use Roles](use-roles)
+- [Critical Infrastructure Reference Feeds](critical-infrastructure-reference-feeds)
+- [Legal Fields](legal-fields)
+- [Feed Visibility & Lifecycle](feed-visibility-lifecycle)
+- [YAML Field Reference](yaml-field-reference)
 
 ## Pipeline
 
-- [Pipeline Overview](pipeline/pipeline-overview.md)
-- [Download Lifecycle](pipeline/download-lifecycle.md)
-- [Processing Lifecycle](pipeline/processing-lifecycle.md)
-- [Feed Status Reference](pipeline/feed-status-reference.md)
-- [Health Classes](pipeline/health-classes.md)
-- [What Triggers Reprocessing](pipeline/triggers-reprocessing.md)
+- [Pipeline Overview](pipeline-overview)
+- [Download Lifecycle](download-lifecycle)
+- [Processing Lifecycle](processing-lifecycle)
+- [Feed Status Reference](feed-status-reference)
+- [Health Classes](health-classes)
+- [What Triggers Reprocessing](triggers-reprocessing)
 
 ## Admin UI
 
-- [Accessing the Admin](admin-ui/accessing-admin.md)
-- [Runtime Status](admin-ui/runtime-status.md)
-- [Feed Inventory](admin-ui/feed-inventory.md)
-- [Artifact Inventory](admin-ui/artifact-inventory.md)
-- [Live Queues](admin-ui/live-queues.md)
-- [Background Work](admin-ui/background-work.md)
-- [Schedule Panel](admin-ui/schedule-panel.md)
-- [Operator Actions](admin-ui/operator-actions.md)
-- [Enable & Disable](admin-ui/enable-disable.md)
+- [Accessing the Admin](accessing-admin)
+- [Runtime Status](runtime-status)
+- [Feed Inventory](feed-inventory)
+- [Artifact Inventory](artifact-inventory)
+- [Live Queues](live-queues)
+- [Background Work](background-work)
+- [Schedule Panel](schedule-panel)
+- [Operator Actions](operator-actions)
+- [Enable & Disable](enable-disable)
 
 ## Integrity
 
-- [Understanding Integrity](integrity/understanding-integrity.md)
-- [Finding Classes](integrity/finding-classes.md)
-- [Recovery Model](integrity/recovery-model.md)
-- [Entity Integrity](integrity/entity-integrity.md)
-- [Running Integrity Checks](integrity/running-integrity-checks.md)
+- [Understanding Integrity](understanding-integrity)
+- [Finding Classes](finding-classes)
+- [Recovery Model](recovery-model)
+- [Entity Integrity](entity-integrity)
+- [Running Integrity Checks](running-integrity-checks)
 
 ## API Reference
 
-- [API Overview](api/api-overview.md)
-- [Health & Status](api/health-status.md)
-- [Feed Endpoints](api/feed-endpoints.md)
-- [Search & Query](api/search-query.md)
-- [Compose Endpoint](api/compose-endpoint.md)
-- [Classification Endpoints](api/classification-endpoints.md)
-- [Methodology Endpoints](api/methodology-endpoints.md)
-- [Infrastructure Endpoints](api/infrastructure-endpoints.md)
-- [Metadata Files](api/metadata-files.md)
-- [Raw File Downloads](api/raw-file-downloads.md)
-- [Rate Limits & CORS](api/rate-limits-cors.md)
+- [API Overview](api-overview)
+- [Health & Status](health-status)
+- [Feed Endpoints](feed-endpoints)
+- [Search & Query](search-query)
+- [Compose Endpoint](compose-endpoint)
+- [Classification Endpoints](classification-endpoints)
+- [Methodology Endpoints](methodology-endpoints)
+- [Infrastructure Endpoints](infrastructure-endpoints)
+- [MCP Endpoint](mcp-endpoint)
+- [Metadata Files](metadata-files)
+- [Raw File Downloads](raw-file-downloads)
+- [Rate Limits & CORS](rate-limits-cors)
 
 ## Monitoring
 
-- [Monitoring Overview](monitoring/monitoring-overview.md)
-- [OpenTelemetry Setup](monitoring/opentelemetry-setup.md)
-- [Netdata Integration](monitoring/netdata-integration.md)
-- [Telemetry Reference](monitoring/telemetry-reference.md)
-- [Log Structure](monitoring/log-structure.md)
+- [Monitoring Overview](monitoring-overview)
+- [OpenTelemetry Setup](opentelemetry-setup)
+- [Netdata Integration](netdata-integration)
+- [Telemetry Reference](telemetry-reference)
+- [Log Structure](log-structure)
 
 ## CLI Tools
 
-- [iprange Command](cli/iprange-command.md)
-- [query Command](cli/query-command.md)
-- [enable Command](cli/enable-command.md)
+- [iprange Command](iprange-command)
+- [query Command](query-command)
+- [enable Command](enable-command)
 
 ## Troubleshooting
 
-- [Understanding Feed Health](troubleshooting/understanding-feed-health.md)
-- [Download Failures](troubleshooting/download-failures.md)
-- [Processing Failures](troubleshooting/processing-failures.md)
-- [Merge Failures](troubleshooting/merge-failures.md)
-- [Common Issues](troubleshooting/common-issues.md)
+- [Understanding Feed Health](understanding-feed-health)
+- [Download Failures](download-failures)
+- [Processing Failures](processing-failures)
+- [Merge Failures](merge-failures)
+- [Common Issues](common-issues)
 
 ## Updating
 
-- [Updating the Binary](updating/updating-binary.md)
-- [Updating the Config Catalog](updating/updating-config.md)
-- [Migration from Bash](migration-from-bash.md)
+- [Updating the Binary](updating-binary)
+- [Updating the Config Catalog](updating-config)
+- [Migration from Bash](migration-from-bash)
 
-## Contributing
+## Catalog Maintenance
 
-- [Contribution Guide](contributing/contribution-guide.md)
-- [Step by Step: Add a Feed](contributing/step-by-step-add-feed.md)
-- [License Requirements](contributing/license-requirements.md)
+- [Catalog Maintenance Guide](contribution-guide)
+- [Step by Step: Add a Feed](step-by-step-add-feed)
+- [License Requirements](license-requirements)
 
 ## Security
 
-- [Security Overview](security/security-overview.md)
-- [Admin Authentication](security/admin-authentication.md)
-- [Production Deployment](security/production-deployment.md)
-- [Rate Limiting](security/rate-limiting.md)
+- [Security Overview](security-overview)
+- [Admin Authentication](security-admin-authentication)
+- [Production Deployment](production-deployment)
+- [Rate Limiting](rate-limiting)
 
 ## Reference
 
-- [Glossary](glossary.md)
+- [Glossary](glossary)
