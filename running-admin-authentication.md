@@ -8,8 +8,14 @@ The daemon supports two modes, controlled by `--admin-auth-mode`:
 
 | Mode | Flag | Behavior |
 |---|---|---|
-| `required` (default) | `--admin-auth-mode=required` | Admin endpoints require HTTP Basic authentication. Missing or wrong credentials deny access. |
+| `required` (default) | `--admin-auth-mode=required` | Admin UI/API endpoints require HTTP Basic authentication. Missing or wrong credentials deny access. |
 | `disabled` | `--admin-auth-mode=disabled` | Admin endpoints skip authentication. Requires a second safety flag. |
+
+`GET /metrics` is the exception. It is an admin-surface Prometheus scrape
+endpoint and is intentionally served without basic authentication. In split mode
+it is available only on the admin listener. In shared-listener mode it is
+available on the shared listener, so protect that listener with bind address,
+firewall, or network policy.
 
 ## Required mode
 
@@ -41,14 +47,14 @@ Browser access prompts for username and password when you visit `/admin`.
 
 If `UPDATE_IPSETS_ADMIN_USER` or `UPDATE_IPSETS_ADMIN_PASSWORD` is missing when auth is required:
 
-- admin endpoints return 503 (Service Unavailable)
+- admin UI/API endpoints return 503 (Service Unavailable)
 - admin access is denied — it does not fall back to open access
 
 The daemon does not guess, default, or silently disable authentication. A missing configuration variable is a hard deny, not a soft skip.
 
 ## Disabled mode
 
-Disabled mode skips authentication entirely. It is intended for local development or trusted networks where you control all access.
+Disabled mode skips authentication entirely. It is intended for local testing or trusted lab networks where you control all access.
 
 To enable it, set **both** flags:
 
@@ -89,6 +95,7 @@ For production deployments:
 2. Use split mode with `--admin-listen 127.0.0.1:18889`.
 3. Set strong credentials in the systemd drop-in.
 4. Restrict the admin port further with a firewall if possible.
+5. Configure `runtime.public_base_url` for the public site; split mode will not start without it.
 
 ```bash
 UPDATE_IPSETS_ADMIN_USER=admin \
@@ -110,12 +117,12 @@ This gives you:
 
 | Goal | Flags |
 |---|---|
-| Local dev, no auth | `--admin-auth-mode=disabled --allow-unauthenticated-admin` |
+| Local testing, no auth | `--admin-auth-mode=disabled --allow-unauthenticated-admin` |
 | Production, shared listener | `--admin-auth-mode=required` + environment credentials |
-| Production, split listener | `--admin-listen 127.0.0.1:18889 --admin-auth-mode=required` + environment credentials |
+| Production, split listener | `--admin-listen 127.0.0.1:18889 --admin-auth-mode=required` + environment credentials + `runtime.public_base_url` |
 
 ## See also
 
-- [Daemon Reference](daemon-reference) — all flags
-- [Listener Topologies](listener-topologies) — shared versus split mode
-- [Environment Variables](environment-variables) — credential and systemd variables
+- [Daemon Reference](https://github.com/firehol/update-ipsets/wiki/daemon-reference) — all flags
+- [Listener Topologies](https://github.com/firehol/update-ipsets/wiki/listener-topologies) — shared versus split mode
+- [Environment Variables](https://github.com/firehol/update-ipsets/wiki/environment-variables) — credential and systemd variables

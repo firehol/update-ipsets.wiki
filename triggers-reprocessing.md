@@ -23,7 +23,7 @@ Operators can trigger work manually:
 - **Recheck** — fetch now, process even if unchanged.
 - **Reprocess** — skip fetch, re-run processing from existing local data.
 
-See [Operator Actions](operator-actions) for when to use each.
+See [Operator Actions](https://github.com/firehol/update-ipsets/wiki/operator-actions) for when to use each.
 
 ## Integrity recovery
 
@@ -45,7 +45,14 @@ Invalid reloads leave the previous configuration in place. No reprocessing happe
 
 ## Critical infrastructure provider-set drift
 
-When the set of configured critical-infrastructure reference feeds changes (additions, removals, or content changes), the downloader forces a refresh of all `critical_infrastructure` sources. This ensures critical-overlap artifacts reflect the current provider set.
+When the configured critical-infrastructure reference set changes, the
+downloader forces a refresh of all `critical_infrastructure` sources. This
+includes additions, removals, and stable source-configuration changes that alter
+the provider-set identity.
+
+The provider-set identity deliberately excludes materialized feed content, entry
+counts, and unique-IP counts. Ordinary content updates flow through the normal
+download and processing paths.
 
 ## What is NOT a trigger
 
@@ -55,5 +62,5 @@ When the set of configured critical-infrastructure reference feeds changes (addi
 
 ## See also
 
-- [Operator Actions](operator-actions) — manual triggers
-- [Pipeline Overview](pipeline-overview) — how triggers flow through the pipeline
+- [Operator Actions](https://github.com/firehol/update-ipsets/wiki/operator-actions) — manual triggers
+- [Pipeline Overview](https://github.com/firehol/update-ipsets/wiki/pipeline-overview) — how triggers flow through the pipeline

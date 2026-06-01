@@ -95,6 +95,6 @@ Then check:
 
 ## See also
 
-- [Step by Step: Add a Feed](step-by-step-add-feed)
-- [License Requirements](license-requirements)
-- [YAML Field Reference](yaml-field-reference)
+- [Step by Step: Add a Feed](https://github.com/firehol/update-ipsets/wiki/step-by-step-add-feed)
+- [License Requirements](https://github.com/firehol/update-ipsets/wiki/license-requirements)
+- [YAML Field Reference](https://github.com/firehol/update-ipsets/wiki/yaml-field-reference)

@@ -18,7 +18,7 @@ If the content is unchanged, the downloader reports `same` and stops. No staging
 
 | Status | Meaning |
 |---|---|
-| `ok` | New or changed content obtained and staged. |
+| `downloaded` | New or changed content obtained and staged. |
 | `not_modified` | Upstream confirmed no change (e.g. HTTP 304). |
 | `same` | Downloaded successfully, but content matches the current local version. |
 | `empty` | Downloaded successfully, but no IPs/CIDRs found in the source. |
@@ -58,5 +58,5 @@ Different feed families take different paths through the downloader:
 
 ## See also
 
-- [Feed Status Reference](feed-status-reference) — complete list of status values
-- [Pipeline Overview](pipeline-overview) — how download fits into the full pipeline
+- [Feed Status Reference](https://github.com/firehol/update-ipsets/wiki/feed-status-reference) — complete list of status values
+- [Pipeline Overview](https://github.com/firehol/update-ipsets/wiki/pipeline-overview) — how download fits into the full pipeline

@@ -41,6 +41,8 @@ Environment="UPDATE_IPSETS_ADMIN_PASSWORD=change-this-secret"
 
 This places the public site on port 18888 and the admin dashboard on `127.0.0.1:18889` with basic auth.
 
+Before enabling this drop-in, set `runtime.public_base_url` in the active catalog to the externally visible public site URL. The daemon rejects split-listener startup without it.
+
 ### Example: custom listen port
 
 ```ini
@@ -104,5 +106,5 @@ Reload fails safely: an invalid config leaves the previous configuration active.
 
 ## Next steps
 
-- [TLS configuration](tls-configuration) — enable HTTPS
-- [Memory planning](memory-planning) — size resource limits for your catalog
+- [TLS configuration](https://github.com/firehol/update-ipsets/wiki/tls-configuration) — enable HTTPS
+- [Memory planning](https://github.com/firehol/update-ipsets/wiki/memory-planning) — size resource limits for your catalog

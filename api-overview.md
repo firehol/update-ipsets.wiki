@@ -17,7 +17,7 @@ Public `/api/v1/` read endpoints accept `GET` and `HEAD`. Unsupported methods on
 
 The MCP endpoint at `/mcp` accepts `GET`, `POST`, and `DELETE` for Streamable HTTP sessions.
 
-`OPTIONS` requests are handled by CORS middleware before route dispatch. See [Rate Limits and CORS](rate-limits-cors).
+`OPTIONS` requests are handled by CORS middleware before route dispatch. See [Rate Limits and CORS](https://github.com/firehol/update-ipsets/wiki/rate-limits-cors).
 
 ## Response formats
 
@@ -37,7 +37,7 @@ The API uses standard HTTP status codes:
 - `405` — method not allowed
 - `429` — rate limit exceeded
 - `500` — internal server error
-- `503` — service not ready (artifact missing, not computed yet)
+- `503` — supporting aggregate/entity artifact is not ready or readable, or required admin authentication is not configured. Missing feed-scoped artifacts usually return `404`.
 
 ## Alias routes
 
@@ -54,14 +54,14 @@ The current version is `v1`. Payload schemas may evolve compatibly within v1 (ne
 
 ## Next steps
 
-- [Health and Status](health-status) — health check and runtime status endpoints
-- [Feed Endpoints](feed-endpoints) — catalog, detail, data, history, comparison, per-feed classification
-- [Search and Query](search-query) — global IP lookup, per-feed scoped search
-- [Compose Endpoint](compose-endpoint) — custom IP set composition
-- [Classification Endpoints](classification-endpoints) — country, ASN, maintainer indexes
-- [Infrastructure Endpoints](infrastructure-endpoints) — critical infrastructure overlap data
-- [Methodology Endpoints](methodology-endpoints) — methodology page content
-- [MCP Endpoint](mcp-endpoint) — Model Context Protocol endpoint for AI agents
-- [Metadata Files](metadata-files) — robots.txt, sitemap, llms.txt
-- [Raw File Downloads](raw-file-downloads) — direct .ipset/.netset file access
-- [Rate Limits and CORS](rate-limits-cors) — rate limiting and cross-origin rules
+- [Health and Status](https://github.com/firehol/update-ipsets/wiki/health-status) — health check and runtime status endpoints
+- [Feed Endpoints](https://github.com/firehol/update-ipsets/wiki/feed-endpoints) — catalog, detail, data, history, comparison, per-feed classification
+- [Search and Query](https://github.com/firehol/update-ipsets/wiki/search-query) — global IP lookup, per-feed scoped search
+- [Compose Endpoint](https://github.com/firehol/update-ipsets/wiki/compose-endpoint) — custom IP set composition
+- [Classification Endpoints](https://github.com/firehol/update-ipsets/wiki/classification-endpoints) — country, ASN, maintainer indexes
+- [Infrastructure Endpoints](https://github.com/firehol/update-ipsets/wiki/infrastructure-endpoints) — critical infrastructure overlap data
+- [Methodology Endpoints](https://github.com/firehol/update-ipsets/wiki/methodology-endpoints) — methodology page content
+- [MCP Endpoint](https://github.com/firehol/update-ipsets/wiki/mcp-endpoint) — Model Context Protocol endpoint for AI agents
+- [Metadata Files](https://github.com/firehol/update-ipsets/wiki/metadata-files) — robots.txt, sitemap, llms.txt
+- [Raw File Downloads](https://github.com/firehol/update-ipsets/wiki/raw-file-downloads) — direct .ipset/.netset file access
+- [Rate Limits and CORS](https://github.com/firehol/update-ipsets/wiki/rate-limits-cors) — rate limiting and cross-origin rules

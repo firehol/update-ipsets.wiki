@@ -30,14 +30,14 @@ Use a history derivative. Add `history:` to the parent source or merge definitio
 **I want to combine multiple feeds into one, with optional exclusions.**
 Use a merge. Define it in `merges/` with `sources` and optional `exclude`.
 
-**I have an ASN or GeoIP database that enriches other feeds.**
-Use a provider database. Configure it as a normal source with `use: [asn]` or `use: [geoip]`.
+**I have ASN, GeoIP, or bogon reference data that enriches other feeds.**
+Use a provider database or provider-style source. Configure ASN and GeoIP databases with `use: [asn]` or `use: [geoip]`. Configure bogon reference sets with `use: [bogons]`; they still publish normal set files when they are not hidden.
 
 ## Detailed pages
 
-- [Source Feeds](source-feeds) — direct upstream feeds
-- [Static Feeds](static-feeds) — config-backed curated lists
-- [Merge Feeds](merge-feeds) — composed feeds with union/exclude
-- [Artifact Parents](artifact-parents) — downloadable artifacts that produce child feeds
-- [History Derivatives](history-derivatives) — time-window feeds from parent history
-- [Provider Databases](provider-databases) — ASN, GeoIP, and bogon enrichment sources
+- [Source Feeds](https://github.com/firehol/update-ipsets/wiki/source-feeds) — direct upstream feeds
+- [Static Feeds](https://github.com/firehol/update-ipsets/wiki/static-feeds) — config-backed curated lists
+- [Merge Feeds](https://github.com/firehol/update-ipsets/wiki/merge-feeds) — composed feeds with union/exclude
+- [Artifact Parents](https://github.com/firehol/update-ipsets/wiki/artifact-parents) — downloadable artifacts that produce child feeds
+- [History Derivatives](https://github.com/firehol/update-ipsets/wiki/history-derivatives) — time-window feeds from parent history
+- [Provider Databases](https://github.com/firehol/update-ipsets/wiki/provider-databases) — ASN, GeoIP, and bogon enrichment sources

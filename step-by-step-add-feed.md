@@ -37,7 +37,7 @@ Place the file under the matching category directory:
 configs/firehol/sources/<category>/<feedname>.yaml
 ```
 
-Use lowercase names with underscores. Avoid path separators, commas, control characters, and non-ASCII characters.
+Use lowercase names with underscores. Avoid path separators, commas, reserved filename characters (`: * ? " < > |`), control characters, and non-ASCII characters.
 
 ## Step 4: Write the source definition
 
@@ -109,4 +109,4 @@ The raw data endpoint is expected to fail for hidden, archived, or non-redistrib
 
 If the direct upstream requires attribution, include it in `attribution`. If redistribution is forbidden, set `redistributable: false`.
 
-See [License Requirements](license-requirements).
+See [License Requirements](https://github.com/firehol/update-ipsets/wiki/license-requirements).

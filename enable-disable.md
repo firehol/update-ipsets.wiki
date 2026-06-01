@@ -11,10 +11,16 @@ You enable and disable feeds and artifact parents separately. Disabling a feed d
 When you disable a feed:
 
 - The scheduler removes it from the download queue.
-- No new downloads or compositions happen.
-- No processing happens.
+- Automatic downloads or compositions stop.
+- Automatic processing stops.
 - Existing published artifacts remain in place.
 - The feed still appears in the admin UI with its disabled state visible.
+
+Manual feed actions are explicit operator requests. Feed-level **Recheck** and
+**Reprocess** can still force the selected feed's own enable marker for that
+one action when local prerequisites exist. Parent constraints still apply: an
+artifact-backed child still needs its artifact parent enabled, and a history
+derivative still needs an enabled parent.
 
 ## Effect on merges
 
@@ -27,7 +33,7 @@ Merges compose from their enabled inputs. Disabling an input changes merge behav
 
 A subtractive input that is disabled, archived, unmaintained, or missing causes the merge to fail rather than producing a broader set than intended.
 
-Inputs that are `unmaintained` or `archived` are also excluded from merge composition, same as disabled inputs.
+Health exclusion is role-sensitive: archived or unmaintained additive inputs are skipped, while archived or unmaintained subtractive inputs fail the merge as a safety stop.
 
 ## Artifact parents and children
 
@@ -50,6 +56,9 @@ The `--enable-all` flag enables all known feeds at startup. This is useful for i
 update-ipsets daemon --enable-all
 ```
 
+This flag is a global runtime override. The current daemon does not use the
+catalog `enabled_by_all` field to exclude sources from `--enable-all`.
+
 ## Persistence
 
 Enable state persists across daemon restarts via marker files on disk. When the daemon restarts, it reads the markers and restores each feed to its last known enable state.
@@ -68,6 +77,6 @@ When a provider database is disabled:
 
 ## See also
 
-- [Feed Inventory](feed-inventory) — viewing and filtering feeds by disabled state
-- [Artifact Inventory](artifact-inventory) — managing artifact parents
-- [Health Classes](health-classes) — how health interacts with merge composition
+- [Feed Inventory](https://github.com/firehol/update-ipsets/wiki/feed-inventory) — viewing and filtering feeds by disabled state
+- [Artifact Inventory](https://github.com/firehol/update-ipsets/wiki/artifact-inventory) — managing artifact parents
+- [Health Classes](https://github.com/firehol/update-ipsets/wiki/health-classes) — how health interacts with merge composition
